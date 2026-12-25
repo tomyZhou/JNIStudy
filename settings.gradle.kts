@@ -20,5 +20,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "JNIStudy"
+
 include(":app")
- 
+include(":ttob")
